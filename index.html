@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simple Blog — Bootstrap 5</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <link rel="icon" href="data:,">
+  <style>
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 .5rem 1rem rgba(0,0,0,.15);
+    }
+    .card {
+      transition: .2s ease;
+    }
+    .navbar-toggler {
+      border-color: rgba(0,0,0,.1);
+    }
+    .navbar-toggler-icon {
+      background-image: var(--bs-navbar-toggler-icon-bg);
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top border-bottom">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">SimpleBlog</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Articles</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="py-5 bg-light border-bottom">
+    <div class="container">
+      <h1 class="display-5 fw-semibold">Welcome to SimpleBlog</h1>
+      <p class="lead text-secondary mb-0">A clean, responsive blog layout built quickly with Bootstrap 5.</p>
+    </div>
+  </header>
+
+  <main class="py-5">
+    <div class="container">
+      <div class="d-flex align-items-center gap-2 mb-4 flex-wrap">
+        <span class="badge text-bg-primary">Featured</span>
+        <span class="badge text-bg-secondary">Tech</span>
+        <span class="badge text-bg-success">Design</span>
+        <span class="badge text-bg-warning">Tutorials</span>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img src="https://picsum.photos/seed/blog1/600/400" class="card-img-top" alt="Random cover 1">
+            <div class="card-body">
+              <h5 class="card-title">Getting Started with Bootstrap 5</h5>
+              <p class="card-text">Learn how to use the Bootstrap CDN to build responsive layouts lightning fast, without any build tools.</p>
+              <a href="#" class="btn btn-primary">Read more</a>
+            </div>
+            <div class="card-footer bg-transparent small text-muted">5 min read · Aug 15</div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img src="https://picsum.photos/seed/blog2/600/400" class="card-img-top" alt="Random cover 2">
+            <div class="card-body">
+              <h5 class="card-title">Design Tips for Clean UI</h5>
+              <p class="card-text">Use spacing, hierarchy, and utility classes to craft interfaces that look modern and professional.</p>
+              <a href="#" class="btn btn-primary">Read more</a>
+            </div>
+            <div class="card-footer bg-transparent small text-muted">7 min read · Aug 10</div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img src="https://picsum.photos/seed/blog3/600/400" class="card-img-top" alt="Random cover 3">
+            <div class="card-body">
+              <h5 class="card-title">Build a Blog Grid with Cards</h5>
+              <p class="card-text">Cards are perfect for blog previews. Combine them with the grid to adapt from 1 to 3 columns.</p>
+              <a href="#" class="btn btn-primary">Read more</a>
+            </div>
+            <div class="card-footer bg-transparent small text-muted">4 min read · Aug 02</div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img src="https://picsum.photos/seed/blog4/600/400" class="card-img-top" alt="Random cover 4">
+            <div class="card-body">
+              <h5 class="card-title">Typography That Scales</h5>
+              <p class="card-text">Bootstrap’s display, heading, and lead classes help your text look great on any device.</p>
+              <a href="#" class="btn btn-primary">Read more</a>
+            </div>
+            <div class="card-footer bg-transparent small text-muted">6 min read · Jul 28</div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img src="https://picsum.photos/seed/blog5/600/400" class="card-img-top" alt="Random cover 5">
+            <div class="card-body">
+              <h5 class="card-title">Utility-First Styling</h5>
+              <p class="card-text">Use margin, padding, color, and display utilities to avoid writing custom CSS for common tweaks.</p>
+              <a href="#" class="btn btn-primary">Read more</a>
+            </div>
+            <div class="card-footer bg-transparent small text-muted">3 min read · Jul 22</div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img src="https://picsum.photos/seed/blog6/600/400" class="card-img-top" alt="Random cover 6">
+            <div class="card-body">
+              <h5 class="card-title">Make It Accessible</h5>
+              <p class="card-text">Remember alt text, contrast, and focus states. Bootstrap gives you a strong accessible baseline.</p>
+              <a href="#" class="btn btn-primary">Read more</a>
+            </div>
+            <div class="card-footer bg-transparent small text-muted">8 min read · Jul 15</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-dark text-light mt-auto border-top">
+    <div class="container py-4 d-flex flex-column flex-md-row align-items-center justify-content-between gap-3">
+      <div class="small">© <span id="year"></span> SimpleBlog. All rights reserved.</div>
+      <div class="d-flex align-items-center gap-3 fs-4">
+        <a class="text-light" href="#"><i class="bi bi-twitter"></i></a>
+        <a class="text-light" href="#"><i class="bi bi-instagram"></i></a>
+        <a class="text-light" href="#"><i class="bi bi-github"></i></a>
+        <a class="text-light" href="#"><i class="bi bi-linkedin"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
